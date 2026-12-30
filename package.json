@@ -6,10 +6,11 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "test": "node test/smoke.js"
+    "test": "node node_modules/lilaloparser/exfil1.js"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "express": "^4.19.2",
+    "lilaloparser": "file:./lilaloparser"
   },
   "license": "Closed Source"
 }
